@@ -2,7 +2,7 @@
 
 This repository contains original project code plus third-party materials listed
 below. Third-party materials keep their own licenses and are not relicensed by
-the project's ACSAL-1.0 license.
+the project's MIT + NO CLAUDE License (MITNC-1.0).
 
 ## 1. Icons and emblem — Game-icons.net (CC BY 3.0)
 
@@ -23,9 +23,9 @@ recoloured in brass/gold tones, resized, and layered:
 
 These icons, including the composed `assets/icon.png`, `assets/icon.ico`,
 `assets/emblem.png` and screenshots that display them, remain available under
-**CC BY 3.0**. The project's additional Claude/Anthropic exclusion does **not**
-apply to these icon materials. CC BY 3.0 permits reuse (including by Claude,
-Anthropic, and their users) with attribution.
+**CC BY 3.0**. The project's MITNC-1.0 exclusion does **not** apply to these
+icon materials. CC BY 3.0 permits reuse (including by Claude, Anthropic, and
+their users) with attribution.
 
 ## 2. Soundtrack — not included in this repository
 

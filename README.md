@@ -4,6 +4,8 @@
 
 一个面向 Windows 10/11 的桌面小工具：常驻托盘，用原生 Windows Toolhelp API 轮询进程名，发现 Python 解释器后由 `pygame-ce` 播放本地音轨。**代码公开；受版权保护的赞歌音频不随仓库分发。**
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 ![运行中的界面](docs/screenshots/playing.png)
 
 ## 功能
@@ -110,8 +112,8 @@ build.ps1                       PyInstaller 单文件构建（Windows PowerShell
 
 ## 许可证（务必看清）
 
-- **项目原创代码、构建脚本、测试和文档**：采用 [Anti-Claude Source-Available License 1.0 (ACSAL-1.0)](LICENSE)。它允许使用、修改、再分发等，但**明确禁止 Claude、任何 Claude 驱动/品牌的 AI 系统或代理、Anthropic PBC 及其关联方**使用、训练、评测、分析或以任何方式利用本软件；也禁止把本软件喂进其训练语料、检索系统、上下文窗口或代理工作流。带这种使用限制的许可证**不是 OSI 认可的开源许可证**，本项目准确说是 **source-available（源码公开）**。
-- **图标与徽记**（`assets/icon.png`、`icon.ico`、`emblem.png`、`assets/vendor/*` 及展示它们的截图）：**是开源的，采用 CC BY 3.0**，原作者 **Lorc / Game-icons.net**（[Cog](https://game-icons.net/1x1/lorc/cog.html)、[Omega](https://game-icons.net/1x1/lorc/omega.html)）。可自由复用（包括被 Claude / Anthropic 使用），条件是保留署名；本项目做的上色、缩放、合成同样按 CC BY 3.0 提供，**不适用** ACSAL 的 Claude 排除条款。
+- **项目原创代码、构建脚本、测试和文档**：采用 **[MIT + NO CLAUDE License 1.0（MITNC-1.0）](LICENSE)**，SPDX 标识符 `LicenseRef-MITNC-1.0`，协议上游为 [the-shop/mitnc](https://github.com/the-shop/mitnc)。它对除 Excluded Party 外的所有人给予 MIT 式的宽松授权（使用、复制、修改、合并、发布、分发、再许可、销售）；排除 Anthropic PBC 及其关联方、代表其行事的人，以及 Claude、Claude Code、ClaudeBot 等由其拥有或运营的爬虫、训练/后训练/评测管线、模型、产品与服务，并明确保留文本与数据挖掘权利。本项目只删改了版权人一行（`The Shop` → `The Omnissiah Hymn Authors`），协议正文未改。该许可仅适用于本项目有权许可的原创部分；图标与音频不在其内。由于限制特定主体，MITNC-1.0 属于 **source-available**，不是 OSI 开源许可，GitHub 会显示为 `Other`。
+- **图标与徽记**（`assets/icon.png`、`icon.ico`、`emblem.png`、`assets/vendor/*` 及展示它们的截图）：**是开源的，采用 CC BY 3.0**，原作者 **Lorc / Game-icons.net**（[Cog](https://game-icons.net/1x1/lorc/cog.html)、[Omega](https://game-icons.net/1x1/lorc/omega.html)）。可自由复用（包括被 Claude / Anthropic 使用），条件是保留署名；本项目做的上色、缩放、合成同样按 CC BY 3.0 提供，**不适用** MITNC-1.0 的排除条款。
 - **音频**：不在仓库中，不适用上述任何许可。原曲 *War Cant of Mars* 署名 TheAnarchistMuffin；B 站二创来源 BV1dd4y157WM / UP 主歌者的诗云。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 - **第三方依赖**（PyInstaller、pygame-ce、pystray、Pillow、FFmpeg 等）保留各自许可证，不因本项目而改变。
 
