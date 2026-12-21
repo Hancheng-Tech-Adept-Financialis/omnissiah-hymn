@@ -1,0 +1,25 @@
+# Build/runtime artifacts
+.deps/
+.venv/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+
+# Private/local audio — never commit copyrighted audio
+assets/hymn.ogg
+assets/source_bilibili.m4s
+assets/*.mp3
+assets/*.wav
+assets/*.flac
+*.ogg
+*.m4s
+*.mp3
+*.wav
+*.flac
+
+# Local configs/reports
+config.json
+report.json

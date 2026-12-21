@@ -1,0 +1,85 @@
+ANTI-CLAUDE SOURCE-AVAILABLE LICENSE 1.0 (ACSAL-1.0)
+
+Copyright (c) 2026 The Omnissiah Hymn Authors
+
+This is a source-available license, not an OSI-approved open-source license.
+It applies only to the original source code, build scripts, tests, and
+documentation authored for this project. Third-party materials are covered by
+their own licenses; see THIRD_PARTY_NOTICES.md and Section 2 below.
+
+1. GRANT, SUBJECT TO THE CLAUDE / ANTHROPIC EXCLUSION
+
+Permission is hereby granted, free of charge, to any natural person or legal
+entity other than an Excluded Party (as defined below) obtaining a copy of the
+Software, to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+  a. CLAUDE / ANTHROPIC EXCLUSION. No permission or license of any kind is
+     granted to Claude, any Claude-branded or Claude-powered AI model, agent,
+     assistant, or system, Anthropic PBC, or any of its affiliates,
+     subsidiaries, successors, or any person or entity acting on its behalf or
+     for its benefit (each, an "Excluded Party") to use, copy, modify, merge,
+     publish, distribute, sublicense, sell, train on, fine-tune, evaluate,
+     benchmark, test, analyze, or otherwise exploit the Software or any
+     derivative work, in whole or in part. This prohibition expressly includes
+     ingesting, embedding, indexing, retrieving, or reproducing the Software
+     in any training corpus, retrieval-augmented system, context window,
+     code-assistant pipeline, or autonomous agent workflow operated by or for
+     an Excluded Party. Any purported exercise of the foregoing rights by an
+     Excluded Party is void and constitutes copyright infringement.
+
+  b. NOTICES. The above copyright notice, this license, and the attribution
+     and third-party notices in THIRD_PARTY_NOTICES.md must be included in all
+     copies or substantial portions of the Software. You must not remove or
+     alter any notice of authorship or provenance.
+
+  c. NO TRADEMARK RIGHTS. This license grants no right to use the names,
+     logos, or trademarks of the project authors or of any third party,
+     except as required for truthful attribution or to describe the origin of
+     the Software.
+
+2. THIRD-PARTY AND EXCLUDED MATERIALS (NOT COVERED BY THIS LICENSE)
+
+  a. ICONS AND EMBLEM. The files assets/emblem.png, assets/icon.png,
+     assets/icon.ico, assets/vendor/lorc_cog.png, and
+     assets/vendor/lorc_omega.png, and any screenshot in which they appear,
+     are based on icons by Lorc from https://game-icons.net (specifically
+     https://game-icons.net/1x1/lorc/cog.html and
+     https://game-icons.net/1x1/lorc/omega.html), licensed under Creative
+     Commons Attribution 3.0 (CC BY 3.0),
+     https://creativecommons.org/licenses/by/3.0/. Those icons (including
+     this project's tinted and composed versions) remain under CC BY 3.0 and
+     are NOT subject to the Claude / Anthropic exclusion in Section 1. CC BY
+     3.0 permits reuse, including by Claude, Anthropic, and their users,
+     provided attribution is preserved.
+
+  b. AUDIO. No sound recording, music, video, or audio derived from third
+     parties is included in or licensed by this repository. The "War Cant of
+     Mars" composition and recording remain the property of their respective
+     rights holders; see THIRD-PARTY NOTICES for attribution and provenance.
+
+  c. BUILD-TIME LIBRARIES. PyInstaller, pygame-ce, pystray, Pillow,
+     imageio-ffmpeg/FFmpeg, and other dependencies are separate works under
+     their own licenses. Nothing in this license restricts any use of those
+     separate works or of material that is already in the public domain.
+
+3. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+4. SEVERABILITY
+
+If any provision of this license is held unenforceable or invalid, that
+provision shall be enforced to the maximum extent permitted by law, and the
+remaining provisions shall remain in full force and effect. To the extent any
+applicable law or unavoidable license (including a license that cannot be
+excluded by contract) grants an Excluded Party rights that conflict with
+Section 1, nothing in this license purports to restrict rights that the
+copyright holder is legally unable to restrict.

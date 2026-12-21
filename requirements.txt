@@ -1,0 +1,4 @@
+# Runtime dependencies (Windows 10/11, Python 3.12 tested)
+pygame-ce>=2.5
+pystray>=0.19
+Pillow>=10

@@ -1,0 +1,4 @@
+# Install for building the exe and converting local audio
+-r requirements.txt
+pyinstaller>=6.10
+imageio-ffmpeg>=0.5
